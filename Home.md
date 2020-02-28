@@ -2,9 +2,7 @@
 
 # 編輯
 
-可能需要瞭解 [[Telegram 基礎]]。
-
-需连接 [[GitHub 機器人 | GitHub bot 簡介]]。
+可能需要瞭解 [[Telegram 基礎]]。无需掌握 GitHub，但需要使用 GitHub 的 [[Issue 功能 | GitHub Issue 簡介]]。
 
 開始編輯前，请务必阅读[[基本原则]]。
 
@@ -12,7 +10,7 @@
 
 # 技工
 
-開始工作前，須提交 GitHub 账号。
+待机中
 
 # Wiki
 
